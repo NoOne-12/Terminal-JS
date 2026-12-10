@@ -1,0 +1,24 @@
+{
+  "name": "terminal-js",
+  "version": "1.0.0",
+  "description": "A modular, interactive command-line terminal environment built with pure JavaScript on Node.js",
+  "type": "module",
+  "main": "bin/cli.js",
+  "bin": {
+    "terminal-js": "bin/cli.js"
+  },
+  "scripts": {
+    "start": "node bin/cli.js",
+    "test": "node --test test/**/*.test.js"
+  },
+  "keywords": [
+    "terminal",
+    "cli",
+    "repl",
+    "shell",
+    "interactive",
+    "command-line"
+  ],
+  "author": "",
+  "license": "MIT"
+}
